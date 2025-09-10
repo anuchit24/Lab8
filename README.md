@@ -20,6 +20,11 @@ A Flutter project with multiple pages.
 ### Show Trip Page
 
 ![Show Trip Page](assets/screenshots/showtrip_page.png)
+![Detile Page](assets/screenshots/detile_page.png)
+
+### Delete Page
+
+![Detile Page](assets/screenshots/delete_page.png)
 
 ---
 
